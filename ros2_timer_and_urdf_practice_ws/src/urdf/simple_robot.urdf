@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="simple_robot">
+  <!-- Base link -->
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="1 1 0.5"/> <!-- width, height, depth -->
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+  </link>
+</robot>
